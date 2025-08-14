@@ -1,6 +1,7 @@
-Allows interecting with OpenAI Model (gpt-4o) for inferencing/prompting
+Allows interecting with OpenAI Model (gpt-4o) for inferencing/prompting using Spring Boot 3.X with Langchain4j framework
 
-Pre-Req: Java 17
+Pre-Req: 
+Java 17 with Spring Boot 3.X and Langchain4j framework
 
 Steps:
 1. Downlaod project from repo.
