@@ -1,0 +1,15 @@
+Allows interecting with OpenAI Model (gpt-4o) for inferencing/prompting
+
+Pre-Req: Java 17
+
+Steps:
+1. Downlaod project from repo.
+2. Add OpenAI API key in application.properties (langchain4j.open-ai.chat-model.api-key). Better to use environment variable and read the value from there.
+Note: You can get api key from OpenAI web site. 
+3. Run Spring Boot application PromptdemoApplication.java from IDE or terminal.
+4. Access endpoint from postman or browser: http://localhost:8080/chat?userMessage=What are u
+
+Model will respond. In my test, model responded with: 
+I am an AI language model created by OpenAI, called ChatGPT. I'm designed to assist with a wide variety of questions, provide information, and help with problem-solving across numerous topics. If you have any questions or need assistance, feel free to ask!
+
+In your test, you might get different response as LLM models are non-deterministic. 
